@@ -1,0 +1,10 @@
+.env
+
+myproject/
+media/
+__pycache__/
+
+*.pyc
+*.pyo
+
+db.sqllite3

@@ -1,0 +1,15 @@
+{% extends 'base/base.html' %}
+
+{% block title %}
+home
+{% endblock %}
+
+
+{% block content %}
+<div>
+    {% include 'mainapp/includes/carousel.html' %}
+</div>
+<div>
+    {% include 'products/includes/categorycard.html' %}
+</div>
+{% endblock %}
